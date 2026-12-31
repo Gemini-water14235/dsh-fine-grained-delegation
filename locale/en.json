@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Fine-grained delegation",
+    "description": "Split a broad task into explicit subtasks, delegate each with concrete deliverables and acceptance criteria, gate every delivery with deterministic checks and an independent reviewer, send concrete gaps back to the same subagent for bounded rework, then merge results with exact-duplicate removal and mark anything unmet. A per-working-directory switch at the left of the composer is off by default. Requires a continuable in-process subagent provider such as spawn."
+  }
+}

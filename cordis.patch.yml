@@ -1,0 +1,15 @@
+# Fine-grained delegation and bounded quality-gated rework for DeepSeek Harness.
+#
+# Every field is optional and documented in README.md. Unknown fields or invalid
+# values fail at activation instead of silently falling back to defaults.
+- insert:
+    - id: fine-grained-delegation
+      name: '@local/fine-grained-delegation'
+      config:
+        provider: spawn
+        toolName: delegate_fine_grained
+        defaultEnabled: false
+        minSubtasks: 2
+        maxSubtasks: 5
+        maxAttempts: 3
+        maxOutputChars: 24000

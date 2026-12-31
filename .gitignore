@@ -1,0 +1,11 @@
+# Dependencies and runtime state
+node_modules/
+.ui-review/
+*.log
+*.tmp
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
